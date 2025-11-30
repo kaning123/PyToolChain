@@ -1,0 +1,11 @@
+{
+    "name": "BLOCK",
+    "version": "1.0.0",
+    "description": "",
+    "type" : ["python","block"],
+    "DetailCfg" : {
+        "pythonfile" : "block.py",
+        "consoleinputdefault" : []
+        },
+    "executable": "block.py"
+}
